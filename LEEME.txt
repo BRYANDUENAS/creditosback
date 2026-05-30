@@ -1,0 +1,45 @@
+CrediFlow - Prueba tecnica
+==========================
+
+Hola, gracias por revisar el proyecto. Aca dejo los pasos para levantarlo.
+Cualquier duda quedo atento.
+
+
+Que necesitan tener instalado
+-----------------------------
+- SQL Server (con Management Studio)
+- .NET 9 SDK
+- Node.js
+
+
+1) Base de datos
+----------------
+Abrir el archivo script.sql en SQL Server Management Studio y ejecutarlo (F5).
+Eso crea la base "Creditos" con todas las tablas y los datos de prueba debido
+a que agregue unas nuevas tablas para una mejor presentaciòn.
+
+Nota: la conexion esta puesta como "Server=localhost". Si su SQL Server usa
+otro nombre (por ejemplo localhost\SQLEXPRESS), hay que cambiarlo en el archivo
+appsettings.json del proyecto CrediFlow.API.
+
+
+2) Backend (la API)
+-------------------
+Entrar a la carpeta CrediFlow.API y correr:
+
+    dotnet run
+
+Queda corriendo en http://localhost:5080
+
+
+3) Frontend (la web)
+--------------------
+Entrar a la carpeta crediflow-web y correr:
+
+    npm install
+    npm run dev
+
+Abre la direccion que aparece en la consola (normalmente http://localhost:5173).
+
+
+
